@@ -1,3 +1,8 @@
+### 📥 Download Software
+👉 **[Download Electrical Contractor ERP (v5.0)](https://github.com/rohitkumar7475king/ElectricalContractorERP/releases/download/v1.0/Setup_ElectricalERP_v5.exe)**
+
+
+
 # ElectricalContractorERP
 ElectricalContractor
 Electrical Contractor ERP (Enterprise Edition v5.0)
